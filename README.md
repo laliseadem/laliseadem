@@ -3,26 +3,6 @@
 </div>
 <div align="center">
 
-# LALISE ADEM WADO
-
-### Aspiring Software Developer
-#### Building meaningful solutions.
-
-<p>
-  <img src="https://img.shields.io/badge/CREATIVE-101426?style=for-the-badge&labelColor=101426&color=A78BFA" />
-  <img src="https://img.shields.io/badge/ALWAYS_LEARNING-101426?style=for-the-badge&labelColor=101426&color=2DD4BF" />
-</p>
-
-*Exploring technology, solving problems, and turning ideas into software.*
-
-<a href="https://github.com/laliseadem">
-  <img src="https://img.shields.io/badge/GitHub-101426?style=for-the-badge&logo=github&logoColor=A78BFA" />
-</a>
-
-</div>
-
----
-
 ## `01` — About Me
 
 Hello! I'm **Lalise**, a Software Engineering student at **Fırat University**.
