@@ -1,4 +1,7 @@
- <div align="center">
+<div align="center">
+  <img src="profile-banner.png" width="100%" alt="Lalise Adem - Aspiring Software Developer">
+</div>
+<div align="center">
 
 # LALISE ADEM WADO
 
